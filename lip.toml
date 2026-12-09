@@ -25,3 +25,11 @@ platform = "win-x64"
 type = "zip"
 urls = ["https://{{id}}/releases/download/v{{version}}/Arke-client-windows-x64.zip"]
 place = [{ src = "arke/", dest = "mods/arke/" }]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/Arke-client-android-arm64.mcmod"]
