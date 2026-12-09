@@ -6,7 +6,7 @@
 
 中文 | [English](README.md)
 
-Arke 是 Minecraft 基岩版的 LeviLamina 模组，在基岩版的 Direct3D 12 渲染器上**0性能损耗**运行为 Iris 和 OptiFine 编写的 Java 版光影包。
+Arke 是 Minecraft 基岩版的 LeviLamina 模组，在基岩版的 Direct3D 12(对于Windows) 和 Vulkan 1.4 或 OpenGL(对于Android) 渲染器上**0性能损耗**运行为 Iris 和 OptiFine 编写的 Java 版光影包。
 
 ## 展示
 
@@ -17,7 +17,7 @@ Arke 是 Minecraft 基岩版的 LeviLamina 模组，在基岩版的 Direct3D 12 
 
 ## 已知问题
 
-- 如果有帧生成之类的软件在运行，游戏左上角的设置按钮不会显示，甚至游戏会崩溃
+- 在Windows上如果有帧生成之类的软件在运行，游戏左上角的设置按钮不会显示，甚至游戏会崩溃
 
 ## 宏
 
@@ -38,7 +38,6 @@ Arke 是 Minecraft 基岩版的 LeviLamina 模组，在基岩版的 Direct3D 12 
 
 ## 计划
 
-- 支持安卓平台
 - 基于 HLSL 的全新光影格式（设计中）
 
 ## 反馈问题

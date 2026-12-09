@@ -6,7 +6,7 @@
 
 [中文](README.zh.md) | English
 
-Arke is a LeviLamina mod for Minecraft Bedrock Edition. It runs Java Edition shader packs written for Iris and OptiFine on Bedrock's Direct3D 12 renderer with **0 Performance Loss**.
+Arke is a LeviLamina mod for Minecraft Bedrock Edition. It runs Java Edition shader packs written for Iris and OptiFine on Bedrock's Direct3D 12(For Windows) and Vulkan 1.4 or OpenGL(For Android) renderer with **0 Performance Loss**.
 
 ## Showcase
 
@@ -17,7 +17,7 @@ iterationRP shader runs on Arke:
 
 ## Known Issues
 
-- If software such as a frame generator is running, the settings button in the upper-left corner of the game screen will not appear, and the game may even crash.
+- If software such as a frame generator is running on Windows, the settings button in the upper-left corner of the game screen will not appear, and the game may even crash.
 
 ## Macros
 
@@ -38,7 +38,6 @@ To handle Bedrock differences in a shader pack:
 
 ## Plans
 
-- Android support
 - A new HLSL-based shader format (in design)
 
 ## Reporting issues
