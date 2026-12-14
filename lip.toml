@@ -32,6 +32,9 @@ place = [{ src = "arke/", dest = "mods/arke/" }]
 side = "client"
 platform = "android-arm64"
 
+[variants."".deps]
+"github.com/LiteLDev/minecraft" = ">=1.26.50 <1.26.80"
+
 [[variants."".assets]]
 type = "mcmod"
 urls = [
